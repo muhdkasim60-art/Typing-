@@ -1,2 +1,0 @@
-# Typing-
-Typing website 
